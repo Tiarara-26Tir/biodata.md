@@ -1,0 +1,18 @@
+public class Ujicobakelash {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // TODO code application logic here
+        System.out.println("Hello Word");
+        System.out.println("Nama\t\t\t: Tiara Calista Sari");
+        System.out.println("NIM\t\t\t: 250605110230");
+        System.out.println("TTL\t\t\t: Blitar - 26,juli,2006");
+        System.out.println("Arti nama\t\t: Mahkota cantik yang murni");
+        System.out.println("Harapan\t\t\t: Menjadi anak yang berhati baik dan cantik dari luar dan dalam");
+        System.out.println("Motto\t\t\t: Permainan akan berahir saat langkahmu terhenti oleh ketakutanmu");
+        
+    }
+    
+}
